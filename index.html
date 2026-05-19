@@ -1,0 +1,201 @@
+<!DOCTYPE html>
+<html lang="id">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Smart Alumni Dashboard | FK UB</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=Fraunces:wght@600;700&family=Space+Grotesk:wght@400;500;700&display=swap" rel="stylesheet" />
+  <link rel="stylesheet" href="styles.css" />
+</head>
+<body>
+  <div class="noise"></div>
+  <div class="page-shell">
+    <header class="hero card">
+      <div class="hero-copy">
+        <p class="eyebrow">Tugas Akhir C6 | Strategic Information Systems Planning</p>
+        <h1>Smart Alumni Ecosystem Dashboard</h1>
+        <p class="lede">
+          Dashboard eksekutif untuk alumni, tracer study, dan pengembangan karir Fakultas Kedokteran Universitas Brawijaya 2026–2030.
+          Disusun dari isi laporan untuk memudahkan pimpinan membaca strategi, roadmap, dan prioritas implementasi.
+        </p>
+        <div class="hero-badges">
+          <span>BI Dashboard</span>
+          <span>Tracer Study</span>
+          <span>Career Development</span>
+          <span>AI & Predictive Analytics</span>
+        </div>
+      </div>
+      <div class="hero-panel card soft">
+        <div class="panel-label">Fokus Utama</div>
+        <ul class="focus-list">
+          <li>Integrasi Portal Alumni, SINATRA, SIAM, dan dashboard pimpinan</li>
+          <li>Automasi tracer study via chatbot dan pelaporan BI</li>
+          <li>Analitik skills gap, employability, dan evaluasi kurikulum</li>
+          <li>Governance data, audit trail, RBAC, dan kepatuhan UU PDP</li>
+        </ul>
+      </div>
+    </header>
+
+    <section class="metrics-grid" aria-label="Key metrics">
+      <article class="metric card accent">
+        <span class="metric-label">Penyelarasan strategis</span>
+        <strong>7</strong>
+        <small>pasang alignment bisnis-SI/TI</small>
+      </article>
+      <article class="metric card accent warm">
+        <span class="metric-label">Portofolio investasi</span>
+        <strong>9</strong>
+        <small>komponen utama 2026–2029</small>
+      </article>
+      <article class="metric card accent deep">
+        <span class="metric-label">Total CAPEX</span>
+        <strong>Rp 1,975 M</strong>
+        <small>estimasi investasi laporan</small>
+      </article>
+      <article class="metric card accent green">
+        <span class="metric-label">Milestone roadmap</span>
+        <strong>5</strong>
+        <small>fase implementasi 2026–2030</small>
+      </article>
+      <article class="metric card accent slate">
+        <span class="metric-label">Quick wins</span>
+        <strong>5</strong>
+        <small>aksi cepat untuk adopsi awal</small>
+      </article>
+      <article class="metric card accent amber">
+        <span class="metric-label">Prioritas tinggi</span>
+        <strong>7</strong>
+        <small>dari 9 inisiatif investasi</small>
+      </article>
+    </section>
+
+    <section class="card section-block visual-block wide-block">
+      <div class="section-head">
+        <div>
+          <p class="eyebrow">Visual ringkas</p>
+          <h2>Donut chart dan diagram alur</h2>
+        </div>
+        <div class="section-chip">Quick visual</div>
+      </div>
+      <div class="visual-grid">
+        <div class="donut-card">
+          <div class="donut-wrap">
+            <div class="donut-chart" id="priorityDonut">
+              <div class="donut-center">
+                <strong>77%</strong>
+                <span>High Priority</span>
+              </div>
+            </div>
+          </div>
+          <div class="legend" id="donutLegend"></div>
+        </div>
+        <div class="flow-card">
+          <div class="flow-diagram" id="flowDiagram"></div>
+        </div>
+      </div>
+    </section>
+
+    <main class="dashboard-grid">
+      <section class="card section-block roadmap-block">
+        <div class="section-head">
+          <div>
+            <p class="eyebrow">Roadmap implementasi</p>
+            <h2>Milestone transformasi digital</h2>
+          </div>
+          <div class="section-chip">2026 → 2030</div>
+        </div>
+        <div id="roadmap" class="timeline"></div>
+      </section>
+
+      <section class="card section-block investment-block">
+        <div class="section-head">
+          <div>
+            <p class="eyebrow">Portofolio investasi</p>
+            <h2>Anggaran utama dan prioritas</h2>
+          </div>
+          <div class="section-chip">Capex-based view</div>
+        </div>
+        <div class="chart-wrap">
+          <div id="investmentChart" class="bar-chart" aria-label="Chart investasi"></div>
+        </div>
+        <div class="mini-summary">
+          <div>
+            <span>High priority</span>
+            <strong>7 item</strong>
+          </div>
+          <div>
+            <span>Medium priority</span>
+            <strong>2 item</strong>
+          </div>
+          <div>
+            <span>Dominan belanja</span>
+            <strong>Portal, AI, BI</strong>
+          </div>
+        </div>
+      </section>
+
+      <section class="card section-block alignment-block wide-block">
+        <div class="section-head">
+          <div>
+            <p class="eyebrow">Strategic alignment</p>
+            <h2>Tujuan bisnis dan enabler SI/TI</h2>
+          </div>
+          <div class="section-chip">Ward & Peppard</div>
+        </div>
+        <div id="alignmentGrid" class="alignment-grid"></div>
+      </section>
+
+      <section class="card section-block governance-block">
+        <div class="section-head">
+          <div>
+            <p class="eyebrow">Governance</p>
+            <h2>Peran, kontrol, dan keamanan data</h2>
+          </div>
+          <div class="section-chip">UU PDP ready</div>
+        </div>
+        <div id="governanceCards" class="governance-grid"></div>
+      </section>
+
+      <section class="card section-block quickwin-block">
+        <div class="section-head">
+          <div>
+            <p class="eyebrow">Quick wins</p>
+            <h2>Aksi cepat yang langsung terasa</h2>
+          </div>
+          <div class="section-chip">Adopsi awal</div>
+        </div>
+        <div id="quickWins" class="quickwin-grid"></div>
+      </section>
+
+      <section class="card section-block insight-block wide-block">
+        <div class="section-head">
+          <div>
+            <p class="eyebrow">Insight eksekutif</p>
+            <h2>Kenapa dashboard ini relevan</h2>
+          </div>
+          <div class="section-chip">Data-driven decision making</div>
+        </div>
+        <div class="insight-copy">
+          <p>
+            Laporan menekankan bahwa pengelolaan alumni FK UB masih terfragmentasi, response rate tracer study perlu ditingkatkan,
+            dan pimpinan membutuhkan dashboard BI untuk evaluasi kurikulum, employability, serta kebutuhan akreditasi LAM-PTKes.
+          </p>
+          <p>
+            Dashboard ini merangkum isi laporan ke dalam struktur eksekutif yang siap dipresentasikan: ringkasan KPI, roadmap, investasi,
+            alignment bisnis-SI/TI, tata kelola, dan aksi cepat implementasi.
+          </p>
+        </div>
+      </section>
+    </main>
+
+    <footer class="footer">
+      <span>Sumber isi: Tugas Akhir Perencanaan Strategi SI Alumni, Tracer Study, dan Pengembangan Karir FK UB 2026–2030</span>
+      <span>Dashboard mandiri HTML/CSS/JS</span>
+    </footer>
+  </div>
+
+  <script src="app.js"></script>
+</body>
+</html>
